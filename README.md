@@ -36,7 +36,7 @@ Soumya’s AI lets you attach PDFs in a chat window and ask about them. It finds
 
 ## 🎥 Demo
 
-![App demo](assets/demo.gif)
+https://github.com/user-attachments/assets/adef85e4-fc04-4628-9fe9-1a7e52abf3ba
 
 ---
 
@@ -60,8 +60,7 @@ soumyas-ai-pdf-chatbot/
 │
 ├── 🐍 mini_chat_app.py                    # Streamlit application
 ├── 📓 notebooks/Mini_Chat_App_Complete.ipynb   # Step-by-step build
-├── 🖼️ assets/                             # Demo GIF and screenshot
-├── 📦 requirements.txt                    # Dependencies
+├── 🎥 Demo🖼️                             # Demo video
 └── 📄 README.md
 ```
 
@@ -75,9 +74,6 @@ Click any file to open it on GitHub.
 |---|---|---|
 | 🐍 App | [**mini_chat_app.py**](./mini_chat_app.py) | Streamlit app source code |
 | 📓 Notebook | [**Mini_Chat_App_Complete.ipynb**](./notebooks/Mini_Chat_App_Complete.ipynb) | Step-by-step build of the app |
-| 📦 Dependencies | [**requirements.txt**](./requirements.txt) | Python packages needed |
-| 🎥 Demo | [**demo.gif**](./assets/demo.gif) | App walkthrough |
-| 🖼️ Screenshot | [**screenshot.png**](./assets/screenshot.png) | The chat screen |
 
 ---
 
@@ -151,9 +147,9 @@ The app opens at `http://localhost:8501`.
 | Platform | Link |
 |---|---|
 | 👤 **Name** | Soumya Ranjan Das |
-| 💼 **LinkedIn** | [linkedin.com/in/your-profile](https://www.linkedin.com/in/your-profile) |
-| 📧 **Email** | your.email@example.com |
-| 🐙 **GitHub** | [github.com/your-username](https://github.com/your-username) |
+| 💼 **LinkedIn** | [linkedin.com](https://www.linkedin.com/in/your-profile) |
+| 📧 **Email** | sd5916111@gmail.com |
+| 🐙 **GitHub** | [github.com](https://github.com/your-username) |
 
 ---
 
