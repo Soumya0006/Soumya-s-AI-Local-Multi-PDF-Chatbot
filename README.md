@@ -148,7 +148,7 @@ The app opens at `http://localhost:8501`.
 |---|---|
 | 👤 **Name** | Soumya Ranjan Das |
 | 💼 **LinkedIn** | [linkedin.com](https://www.linkedin.com/in/soumya-ranjan-das-660a1140b/) |
-| 📧 **Email** | [Email.com](sd5916111@gmail.com |
+| 📧 **Email** | [Email.com](mailto:sd5916111@gmail.com)
 | 🐙 **GitHub** | [github.com](https://github.com/Soumya0006) |
 
 ---
